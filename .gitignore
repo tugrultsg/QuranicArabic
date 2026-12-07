@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Dependencies & builds
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets (live in /Users/Shared/secrets, symlinked in)
+.env
+.env.*
+*.env
