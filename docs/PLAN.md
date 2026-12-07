@@ -2,31 +2,49 @@
 6 Aralık 2026 · Kurucuya öneri
 
 > **TL;DR — Özet ve en önemli bulgular**
-> - Üç derslik kapalı bir pilotu deneyelim. Yıllık üretim kararını bir hafta sonraki bağımsız çözümlere bağlayalım.
-> - Türkçede yakın rakipler var. Renkli slayt ve sık kelime seçimi tek başına gerekçe oluşturmuyor. [İlim Halkası][ilim] · [Kuranı Anlama][elli]
-> - Tanıdık bir ayette “şimdi anladım” duygusuna yer açalım. Öğrenmeyi, meali bilinmeyen başka bir ayetle ölçelim.
-> - İlk denemede dokuz dakika video, on beş dakika öğrencinin kendi çalışması olsun. Bu süre dağılımı bir hipotez. [Video araştırması][guo]
-> - En sık 100 lemma etiketli gövde geçişlerinin %57,53’ünü kapsıyor. Cümle anlamı için ayrı görev gerekiyor. [QAC v0.4][raw]
-> - İlk yatırım kâğıt alıştırma, iyi cevap anahtarı ve bağımsız uzman kontrolü olsun. Yazılım ve ikinci dil sürümü bekleyebilir.
+> - Üç derslik kapalı bir pilot öneriyoruz. Asıl soru, öğrencinin bir hafta sonra yeni bir ayette iki adın ilişkisini kendi başına kurup kuramadığı.
+> - Türkçede benzer dersler var. Kursun farkı, öğrenciye yanlışını bulma ve başka bir ayette yeniden deneme fırsatı vermesi olabilir. [Rakip örnekleri][ilim] · [Kelime kursu][elli]
+> - Tanıdık bir ayetle başlayalım. İlerlemeyi ölçerken öğrencinin mealini zaten bildiği örnekleri ayıralım.
+> - İlk denemede dokuz dakika video ve on beş dakika bireysel çalışma öneriyoruz. Bu sürelerin hedef kitleye uygunluğu henüz doğrulanamadı. [Video araştırması][guo]
+> - En sık 100 lemma, etiketli gövde geçişlerinin %57,53’ünü kapsıyor. Cümleyi anlama becerisini ayrıca ölçelim. [QAC v0.4][raw]
+> - İlk bütçeyi alıştırmalara ve bağımsız uzman denetimine ayıralım. Yıllık seri ve İngilizce sürüm için pilot sonucunu bekleyelim.
 
 ## 1. Dürüst değerlendirme
 
 **Kanıt ne diyor**
 
-Kurucunun güçlü sezgisi, zaten okuyabilen kişiye bildiği bir pasajdan giriş sunmak. Yakın bir Türkçe dersin konusu ve devam isteği bildiren yorumlar bu ihtiyaca işaret ediyor. Talebin büyüklüğü ve düzenli çalışacak öğrenci sayısı doğrulanamadı. Uygulama aralarını savunan ikinci dil bulguları var. Bu kanıt Türkçe konuşanların bir yıl sonunda bağımsız Kur’an okumasını öngörmeye yetmiyor. [İlim Halkası][ilim] · [Kim ve Webb][kim]
+### Neden tutabilir
+
+- Fâtiha’yı kelime kelime açıklayan Türkçe bir derste izleyicilerin devamını istemesi, bildiği bir ayeti anlamak isteyen bir kitleye işaret ediyor. [İlim Halkası][ilim]
+- İkinci dil araştırmalarında çalışmayı günlere yaymak öğrenmeyi destekliyor. Bu bulgu, aynı yapıya birkaç gün sonra dönmeyi denemek için gerekçe sunuyor. [Kim ve Webb][kim]
+- Üniversite derslerinde anlatım arasına hatırlama soruları eklemek öğrenmeye yardımcı olmuş. İzleyiciye cevabı göstermeden önce söz vermek bu yaklaşımın denenebilir bir karşılığı. [Szpunar ve arkadaşları][szp]
+
+### Neden tutmayabilir
+
+- İzleyicinin zaten kelime, gramer ve hafıza odaklı Türkçe seçenekleri var. Yalnızca daha güzel slaytlar hazırlamak kursu seçmesi için yeterli olmayabilir. [İlim Halkası][ilim] · [MUHKEM][muhkem]
+- Videoyu isteyerek izleyen kişi kâğıdı açmayabilir. Kısa izleme süresinin YouTube önerilerinde dezavantaj yaratması da bir hipotez. Video araştırması bu kanalın keşfedilme olasılığını ölçmüyor. [Guo ve arkadaşları][guo]
+- Bir ayetin mealini ezberden söylemek, iki kelime arasındaki bağı anlamış gibi görünebilir. Özellikle hafızlarda kaç yeni örnek gerekeceği doğrulanamadı. [Ölçme tasarımı](arastirma/C-ogrenme-bilimi.md)
+- Metni ve anlamı bağımsız denetleyecek uzmanın bulunabilirliği ve ders başına maliyeti henüz bilinmiyor. İki derslik haftalık tempo, uzman süresini aşıyorsa yayın seyrelmeli.
 
 **Bizim önerimiz / yorumumuz**
 
-İlk karar, öğrencinin açıklama kalkınca da tamlamayı kurup kuramadığı olsun. Pilotun maliyetini belirleyen iş ses sentezinden çok doğru örnek seçme, yazılı yanıt okuma ve uzman süresidir. Aşağıdaki riskler için ilk işareti daha fazla bölüm üretmeden arayalım.
+### İlk olarak neyi denemeye değer
 
-| Risk | Pilot sırasında bakılacak işaret ve karşılık |
-|---|---|
-| Pedagoji | Kelime doğru, ilişki tersse iki dilde tamlayan sırasını yeniden modelle. |
-| İzleyici kazanımı | İlk derse ilgi var ama ikinciye dönüş düşükse vaat ile çalışma yükünü ilk ekranda birlikte göster. |
-| Dinî hassasiyet ve güven | Öğrenci öğretim amaçlı kısa karşılığı ayetin bütün yorumu sanıyorsa pasaj sınırını göster, bağlamı uzmanla yeniden yaz. |
-| Doğruluk | Tek bir yanlış referans, hareke veya anlam yönü bile ilgili dersi yayından önce düzeltmeyi gerektirir. |
-| YouTube ve izleme süresi | Kâğıtta geçen süre kanalın izleme ölçüsüne girmez. Dokuz dakikalık biçimin önerilere etkisi doğrulanamadı. Keşif ve öğrenme sonuçlarını ayrı izle. [Video araştırmasının bağlamı][guo] |
-| Sürdürülebilirlik | Her dersin yazım, kayıt ve denetim saatini kaydet. Kurucunun haftalık bütçesi iki dersi karşılamıyorsa önce yayın sıklığını azalt. |
+“Kimin Rabbi?” sorusunu üç ders boyunca farklı ayetlerde izleyelim. Tanıdık pasaj ilk derse anlam kazandırır. Yatırım kararını ise yedi gün sonra, öğrenci açıklama olmadan yeni bir parçada aynı ilişkiyi kurduğunda verebiliriz.
+
+1. Uzmanla üç dersin örneklerini seçelim ve gizli ölçüm formlarını ayrı hazırlayalım.
+2. Üç gruptan sekizer gönüllüyle başlayıp ilk yazılı cevapları ve tekrara dönüşleri kaydedelim.
+3. Son dersten yedi gün sonra cevapları iki değerlendiriciye bağımsız puanlatalım ve Bölüm 5’teki karar kuralını uygulayalım.
+
+| Kurucunun varsayımı | Durum | Kanıt bağlantısı ve sınırı |
+|---|---|---|
+| Harekeli metni okuyup anlam için meale dönenlere ulaşabiliriz. | Kısmen | Türkçe örnekte ilgi görülüyor. Düzenli çalışacak kitlenin büyüklüğü bilinmiyor. [Örnek ders][ilim] |
+| Benzer kanal çok az. | Çürütüldü | Birden fazla yakın seçenek farklı yöntemlerle aynı ihtiyaca sesleniyor. [İlim Halkası][ilim] · [Şadi Eren][sadi] · [Necla Yasdıman][necla] |
+| Bir ders için 20–30 dakika uygun. | Doğrulanamadı | MOOC izleme verileri bu kitle için ideal toplam çalışma süresini vermiyor. [Guo ve arkadaşları][guo] |
+| Eğitmenin görünmediği slayt ve ses biçimi yeterli. | Doğrulanamadı | Görsel öğretim örnekleri var. Bu biçimde bağımsız çözüm başarısı gösterilmedi. [Rakip incelemesi](arastirma/A-rakipler.md) |
+| ElevenLabs Türkçe anlatıma uygun. | Doğrulanamadı | Erişim var. Dinleyicinin anlaşılırlık ve güven değerlendirmesi eksik. [Kurucunun başlangıç fikri](brief/00-fikir.md) · [Ses araştırması](arastirma/C-ogrenme-bilimi.md) |
+| Math Academy benzeri ilerleme YouTube’da kurulabilir. | Kısmen | Aralıklı tekrarın dayanağı var. Öğrencinin kendi yanlışını ve takvimini takip edebilmesi pilotta sınanacak. [Kim ve Webb][kim] · [Yöntem incelemesi](arastirma/C-ogrenme-bilimi.md) |
+| Önce Türkçe, ardından İngilizce sürüm hazırlamak uygun. | Doğrulanamadı | Bu sıra kurucunun tercihi. Türkçe pilot İngilizce talebi veya uyarlama maliyetini ölçmeyecek. [Başlangıç fikri](brief/00-fikir.md) |
 
 ## 2. Konumlandırma ve gerçek fark
 
@@ -36,9 +54,9 @@ Kurucunun güçlü sezgisi, zaten okuyabilen kişiye bildiği bir pasajdan giri�
 
 **Bizim önerimiz / yorumumuz**
 
-Harekeli metni okuyup anlam için meale dönen Türkçe konuşana “önce çöz, yanlışın hangi ilişkide olduğunu gör, yeni ayette yeniden dene” deneyimi sunalım. Örneğin “insanların Rabbi” yerine “Rabbin insanları” yazan kişiye iki adı tekrar ezberletmek yerine “Kimin Rabbi?” sorusuyla tamlayanı işaretletelim. Hafızlarda ezber ile çözümlemeyi, ilahiyat eğitimi almamış yetişkinlerde terim yükünü, gençlerde telefondan durdurup yazmayı ayrı gözleyelim. Biçim kolay kopyalanır. Zamanla değer yaratabilecek birikim, uzman denetimli eşdeğer madde çiftleri, anonim hata örüntüleri ve hangi düzeltmenin sonraki ayette işe yaradığının kaydıdır.
+Öğrenci “âlemlerin Rabbi” örneğini izledikten sonra başka bir tamlamayı kendi başına çözebilmeli. “İnsanların Rabbi” yerine “Rabbin insanları” yazarsa iki adı da tanımış olabilir. “Kimin Rabbi?” diye sorup cevabı Arapça parçada göstermesini isteyelim. Böylece hangi ilişkiyi ters kurduğunu görebilir. Hafızlarda ezberin, ilahiyat eğitimi almamış yetişkinlerde terimlerin, gençlerde ise telefondan çalışmanın çözümü nasıl etkilediğini izleyelim. Kurs geliştikçe uzmanların denetlediği eşdeğer sorular ve anonim hata kayıtları, hangi açıklamanın sonraki ayette işe yaradığını gösterebilir.
 
-Keşif hipotezi, kısa bir “aha” videosundan ilgili numaralı ana derse açık geçiş vermek. Shorts için ana derse geçişi, kurs oynatma listesi için ikinci derse dönüşü ve alıştırma teslimini izle. Kısa video veya uzun izleme süresi için algoritmik üstünlük varsayma. Yayın sonrası izlenme, öğrenme rubriğinin dışında kalsın.
+Yayın kararı çıkarsa kısa bir videoda tek bir ilişkiyi gösterip izleyiciyi numaralı ana derse yönlendirelim. Kaç kişinin Shorts’tan derse geçtiğini, ikinci derse döndüğünü ve alıştırmayı teslim ettiğini ayrı izleyelim. Öğrenme kararını yazılı çözümler belirlesin.
 
 ## 3. Ders modeli
 
@@ -50,41 +68,36 @@ Keşif hipotezi, kısa bir “aha” videosundan ilgili numaralı ana derse aç�
 
 Örnek oturumun sorusu “Kimin Rabbi?” Aşağıdaki süreler oynatıcıdaki dokuz dakikayı ve izleyicinin ayrıca ayırdığı on beş dakikayı gösterir. Ayet parçaları kaynak yazımıyla alınmıştır.
 
-| Dakika | Ekran ve ses | Öğrencinin işi ve dönüt |
-|---|---|---|
-| 0–1 | Fâtiha 1:2 sonunda رَبِّ ٱلْعَٰلَمِينَ görünür. Anlatıcı “Kimin Rabbi?” diye sorar. Kontrol edildi: [Tanzil 1:2][f] | İlk tahminini söyler. |
-| 1–3 | İki ad görünür. Anlatıcı önce “Rabbi”, sonra “âlemlerin” diyerek aralarındaki bağı çizer. | Türkçede “âlemlerin Rabbi” sırasını parmağıyla izler. |
-| 3–5 | Ok ve karşılık sırayla kaybolur. | Durdurur, tamlayanı işaretler. Ok yeniden belirince yönü kontrol eder. |
-| 5–7 | Nâs 114:1 sonu بِرَبِّ ٱلنَّاسِ görünür. Anlatıcı baştaki edatı ayırır. Kontrol edildi: [Tanzil 114:1][nas] | Türkçe kapalıyken “insanların Rabbine” der. Ters kurduysa “Kimin?” sorusuna döner. |
-| 7–9 | İki ayet yan yana, ardından yalnız referans ve boş iki kutu görünür. | İlişkiyi kendi cümlesiyle açıklar, model cevabı açar. “Daha önce okuyordum, bugün ne fark ettim?” yanıtı isteğe bağlıdır. |
-| 9–15 | Video kapalı, tek sayfalık çalışma kâğıdı | İki parçayı yeniden çözer, bağ çizip Türkçesini yazar. |
-| 15–20 | Katlanmış cevap anahtarı | İlk cevabı korur, hatayı kelime, yön veya edat olarak işaretler, yanlış adımı yeniden yapar. |
-| 20–24 | Tarihli tekrar kutuları | Ertesi gün ve üçüncü gün Türkçeyi kapatıp iki ilişkiyi geri çağırır. Yedinci gün için yeni örnek randevusunu yazar. |
+| Dakika | Ekranda ne var | Ne duyuluyor | İzleyici ne yapıyor | Cevabını nasıl kontrol ediyor | Ne zaman tekrar edecek |
+|---|---|---|---|---|---|
+| 0–1 | Fâtiha’nın رَبِّ ٱلْعَٰلَمِينَ parçası görünür. [Tanzil 1:2][f] | Anlatıcı “Kimin Rabbi?” diye sorar. | İlk tahminini söyler. | Tahminini bir sonraki açıklamayla karşılaştırır. | 3. dakikada yardımsız dener. |
+| 1–3 | Bir ok iki adı birbirine bağlar. | Anlatıcı iki adı okur ve Türkçede neden “âlemlerin Rabbi” dediğimizi açıklar. | Her iki dilde adların sırasını izler. | “Kimin?” sorusuna karşılık gelen adı ekranda bulur. | 3. dakikada aynı bağı kurar. |
+| 3–5 | Önce bağlantıyı gösteren ok, sonra Türkçe karşılık gizlenir. | “Videoyu durdur ve tamlayanı işaretle.” | Hangi adın soruyu yanıtladığını gösterir. | Video sürünce kendi işaretini yeniden beliren okla karşılaştırır. | 5. dakikada yeni örneğe geçer. |
+| 5–7 | Nâs’ın بِرَبِّ ٱلنَّاسِ parçası görünür. [Tanzil 114:1][nas] | Anlatıcı baştaki edatı ayırarak okur. | Türkçesi görünmeden parçanın anlamını söyler. | “İnsanların Rabbine” karşılığıyla kendi cevabındaki yönü ve edatı kontrol eder. | 7. dakikada iki örneğe birlikte döner. |
+| 7–9 | İki pasajın yerini ayet numaraları ve iki boş kutu alır. | “İki adda nasıl bir ilişki gördün?” | Bağı kendi cümlesiyle açıklar. Dilerse bugün ne fark ettiğini söyler. | Açıklamasını ekrandaki örnek cevapla karşılaştırır. | Video bitince kâğıtta dener. |
+| 9–15 | Video kapanır. İki pasaj çalışma kâğıdındadır. | Sesli yönerge sona ermiştir. | İki bağı çizer ve Türkçelerini yazar. | İlk cevabını saklar, anahtarı 15. dakikada açar. | 15–20. dakikalarda yanlış adımı yineler. |
+| 15–20 | Kâğıtta veya telefonda alıştırma anahtarı açıktır. | Sessiz çalışır. | Hatasını kelime, yön veya edat olarak işaretler. | Yanlış adımı yeniden çözüp anahtarla karşılaştırır. | Ertesi gün iki bağı hatırlamaya çalışır. |
+| 20–24 | Çalışma kâğıdında tekrar tarihleri için kutular vardır. | Sessiz çalışır. | Üç tarihi takvimine yazar. | İlk iki tekrarda Türkçeyi kapatır, yanıtladıktan sonra açar. | 1. ve 3. gün aynı ilişkileri, 7. gün yeni bir örneği çözer. |
 
-Başlangıç seti numaralı oynatma listesi, yazdırılabilir tek sayfa, telefonda okunabilen ayrı anahtar ve takvim kutularıdır. İki grupta da geri dönenlerin en az üçte biri neyi ne zaman tekrarlayacağını karıştırırsa önce sayfayı sadeleştir. Sorun sürer ve elle takip haftada iki saati aşarsa yalnız sıradaki tekrar ile önceki hata türünü gösteren küçük araç dene. İçerik anlaşılmıyorsa yazılım bu kararı çözmez.
+Başlangıç için numaralı oynatma listesi, tek sayfalık alıştırma, telefonda okunabilen anahtar ve tekrar takvimi yeterli olabilir. İki grupta da geri dönenlerin en az üçte biri neyi ne zaman çalışacağını karıştırırsa önce kâğıdı sadeleştirelim. Sorun sürüyor ve elle takip haftada iki saati aşıyorsa öğrenciye sıradaki tekrarı ve önceki hatasını gösteren küçük bir araç deneyelim.
 
 ## 4. Ölçülebilir müfredat
 
 **Kanıt ne diyor**
 
-B’nin yöntemi lemma etiketli 74.608 gövde geçişini sayıyor. En sık 100 madde 42.921 geçişi kapsıyor (%57,53). Yalnız isim, özel isim, sıfat, fiil ve zarflar kendi içinde yeniden sıralandığında ilk 100, 52.199 içerik geçişinin 23.882’sini kapsıyor (%45,75). Önek ve sonekleri bağımsız kelime saymıyoruz. Bu iki paydanın hiçbiri öğrencinin anladığı ayet sayısını ölçmüyor. [Veri][raw] · [Yöntem ve kod](arastirma/B-kaynaklar.md)
+Bir lemma, çekimli biçimlerin bağlandığı sözlük maddesidir. QAC verisinde lemma etiketi taşıyan 74.608 gövde geçişi var. En sık 100 lemma bunların 42.921’ini kapsıyor (%57,53). Yalnızca isim, özel isim, sıfat, fiil ve zarfları kendi aralarında sıralarsak ilk 100 madde 52.199 geçişin 23.882’sini kapsıyor (%45,75). Hesapta önek ve sonekler ayrı kelime sayılmıyor. Bu oranlar bir kelimeyle karşılaşma sıklığını anlatır. Öğrencinin ayeti anlayıp anlamadığını yazılı çözümü gösterir. [QAC verisi][raw] · [Yöntem ve kod](arastirma/B-kaynaklar.md)
 
 **Bizim önerimiz / yorumumuz**
 
-Haftada iki yeni ders × 24 dakika, üç kısa tekrar × 12 dakika ve 36 dakika bağımsız okuma olmak üzere **iki saat**. Ay başına dört öğretim haftası, yılda 96 ders; kalan haftalar telafi için. Sıklık sütunu B’nin koduyla aynı girdiden hesaplanan ilk N için karşılaştırma değeridir. Öğretim listesi önkoşullar nedeniyle değişirse gerçek seçkinin toplamını yeniden hesapla. Aşağıdaki kazanımlar pilot sonrası ayarlanacak hedeflerdir. Örnek pasajlar öğretim içindir.
+Haftalık iki saati şöyle deneyelim. İki yeni derse 24’er dakika, üç tekrara 12’şer dakika, bağımsız okumaya da 36 dakika ayıralım. Ayda dört öğretim haftasıyla yılda 96 ders eder. Kalan haftalar telafiye ayrılabilir. Tablodaki sıklık değerleri en sık N lemma için hesaplanmıştır. Öğretim sırası önkoşullara göre değiştiğinde seçilen kelimelerin kapsamını yeniden hesaplayalım. Aylık hedefler pilot sonucuna göre ayarlanabilir.
 
-| Ay / yeni ders aralığı | Birikimli lemma / gövde geçişi | Yapı ve öğretim pasajı | Görülmemiş metinde ölçüm |
-|---|---|---|---|
-| 1 / 1–8 | 24 / 27.655 (%37,1) | İki isimli tamlama, edat, bağlı zamir. Fâtiha 1:2–5 | **Kelime tanıma:** 10 biçimden 8’ine bağlama uygun karşılık. |
-| | | | **Ana anlam:** 5 kısa parçadan 3’ünde iki adın ilişkisini doğru Türkçeyle kurar. |
-| 3 / 9–24 | 60 / 37.415 (%50,1) | İsim cümlesi, sıfat, şahıs ve olumsuzluk. İhlâs 112:1–4 | **Kelime tanıma:** 15 biçimden 12’sini ekinden ayırıp tanır. |
-| | | | **Ana anlam:** 5 kısa cümleden 3’ünde yüklem ve olumsuzluğun kapsamını açıklar. |
-| 6 / 25–48 | 100 / 42.921 (%57,53) | Geçmiş ve geniş/şimdiki zaman çekimi, özne ve nesne. Yûsuf 12:4–6 | **Kelime tanıma:** 20 çekimli biçimden 16’sını tanır. |
-| | | | **Ana anlam:** 5 yeni cümleden 4’ünde kimin ne yaptığını söyler. |
-| 9 / 49–72 | 180 / 49.223 (%66,0) | Bağlaç, ilgi cümlesi, zamir gönderimi. Kehf 18:9–13 | **Kelime tanıma:** Önceki aylardan karışık 25 biçimde 20 doğru. |
-| | | | **Ana anlam:** 5 iki cümlelik parçanın 3’ünde olaylar arası bağı ve zamirin karşılığını gösterir. |
-| 12 / 73–96 | 300 / 54.951 (%73,65) | Şart–sonuç, vurgu, anlatıda konuşan değişimi. Yûsuf 12:89–92 | **Kelime tanıma:** 30 biçimde 24 doğru. |
-| | | | **Ana anlam:** 5 kısa yeni pasajın 4’ünde ana önermeyi yazar ve iki metin işaretiyle gerekçelendirir. |
+| Dönem | En sık lemmaların kapsamı | Derste çalışılacak yapı ve pasaj | Yeni metinde kelime hedefi | Yeni metinde anlam hedefi |
+|---|---|---|---|---|
+| 1. aya kadar, ders 1–8 | 24 lemma, 27.655 geçiş (%37,07) | Fâtiha 1:2–5 ile iki isimli tamlama, edat ve bağlı zamir çalışılır. | 10 biçimden 8’ine bağlama uygun karşılık verir. | 5 parçanın 3’ünde iki adın ilişkisini Türkçe kurar. |
+| 3. aya kadar, ders 9–24 | 60 lemma, 37.415 geçiş (%50,15) | İhlâs 112:1–4 ile isim cümlesi, sıfat, şahıs ve olumsuzluk çalışılır. | 15 biçimden 12’sini ekinden ayırıp tanır. | 5 cümlenin 3’ünde yüklemi ve olumsuzluğun kapsamını açıklar. |
+| 6. aya kadar, ders 25–48 | 100 lemma, 42.921 geçiş (%57,53) | Yûsuf 12:4–6 ile geçmiş ve geniş/şimdiki zaman çekimi, özne ve nesne çalışılır. | 20 çekimli biçimden 16’sını tanır. | 5 cümlenin 4’ünde kimin ne yaptığını söyler. |
+| 9. aya kadar, ders 49–72 | 180 lemma, 49.223 geçiş (%65,98) | Kehf 18:9–13 ile bağlaç, ilgi cümlesi ve zamirin hangi ada döndüğü çalışılır. | Önceki aylardan seçilen 25 biçimden 20’sini tanır. | İkişer cümlelik 5 parçanın 3’ünde olayların bağını ve zamirin karşılığını gösterir. |
+| 12. aya kadar, ders 73–96 | 300 lemma, 54.951 geçiş (%73,65) | Yûsuf 12:89–92 ile şart ve sonuç, vurgu ve konuşan kişinin değişimi çalışılır. | 30 biçimden 24’ünü tanır. | 5 yeni pasajın 4’ünde ana düşünceyi yazar ve metinden iki işaretle gerekçelendirir. |
 
 Her ölçümde hedef dışı nadir sözcüğe yalın sözlük ipucu ver, hedef kelimeyi ipucusuz sor. İpucu kullanımını kaydet. Öğretim örnekleri ve aylık test havuzu ayrı tutulur. Öğrenciye sunulabilecek iki hedef cümlesi:
 
@@ -110,25 +123,20 @@ C’nin Felak 113:1 önerisi hedef kitlede Türkçe mealin hatırlanmasına aç�
 
 **Bizim önerimiz / yorumumuz**
 
-Üç ders, tek yapıda modeli görme, yönlendirilmiş çözme ve yardımsız bulmayı sınamaya yeterli bir ilk üretim birimi. Pilot onaylanırsa yetişkin Kur’an kursu, üniversite topluluğu ve hafızlık mezun çevresinden sekizer gönüllü hedefle (24 kişi). Grupları sırasıyla ilahiyat okumamış yetişkinler, 18–24 yaşında hafız olmayan gençler ve yetişkin hafızlar olarak kaydet. Kısa bir harekeli pasajı okuyabilen, düzenli Arapça çözümleme yapamayanları al. Eğitim geçmişi ve okuma hızını ayrıca kaydet.
+Üç ders boyunca öğrenci aynı yapıyı önce açıklamayla görür, sonra yönlendirmeyle çözer ve son olarak kendisi bulur. Kapalı pilot için ilahiyat eğitimi almamış yetişkinlerden, hafız olmayan 18–24 yaşındaki gençlerden ve yetişkin hafızlardan sekizer gönüllü hedefleyelim (24 kişi). Katılımcılar kısa, harekeli bir pasajı okuyabilmeli ve anlamını çıkarmak için desteğe ihtiyaç duymalı. Başlangıçta eğitim geçmişlerini ve okuma hızlarını kaydedelim.
 
-1. Ön testte eş güçlükte dört kısa parça kullan. Her madde açıldığında çözümden önce “Bu ayetin mealini biliyor musun?” ve “Arapçasını ezbere biliyor musun?” sorularına evet/hayır/emin değilim cevabı al. Meali bilinen veya belirsiz maddeyi ayrı raporla, birincil puan için önceden hazırlanmış eşdeğer yedeği kullan. Yalnız Arapça ezberi olanları işaretleyerek ayrıca göster. Ön testte yanıt anahtarı verme.
-2. İki eşdeğer formu grup içinde dönüşümlü ata (A→B, B→A). Hiçbir katılımcı aynı maddeyi iki kez görmesin. Form başına iki tek tamlayan ve iki eşgüdümlü tamlayan örneği kullan. Ders, ödev ve tekrar havuzlarından test referanslarını çıkar. Hedef dışı adlar için aynı biçimde yalın Türkçe sözlük sağla.
-3. İlk hafta üç dersi ve +1/+3 gün tekrarlarını uygula. Son dersten yedi gün sonra kapalı anahtarla diğer formu ver. Son testte de **her madde için** önbilgi sorularını yanıtlamadan çözümü başlatma. Dört temiz madde kalmayan kişiyi eksik ölçüm olarak bildir. Öğretmenin yönlendirmesi ve meal araması olmadan ilk cevabı topla.
-4. Kelimeyi tanıma (K), tamlama sınırı ve yönü (Y), parçanın ana anlamı (A) için madde başına ayrı ayrı 0 veya 1 ver. K için ipucusuz hedef olan “Rab” bulunmalı. Y için baş isim ve bütün tamlayanlar işaretlenmeli. A için ilişki Türkçede eksiksiz kurulmalı. Eş anlamlı karşılık kabul edilir. Bütün ayetin tefsirini isteme. İki değerlendirici kimlik ve test zamanını görmeden puanlasın, ayrılıkları anahtara göre birlikte çözsün.
+1. **Başlangıç ölçümü.** Dört kısa parçada her çözümden önce iki soru soralım. “Bu ayetin mealini biliyor musun?” ve “Arapçasını ezbere biliyor musun?” Her biri için “evet”, “hayır” veya “emin değilim” yanıtı alınsın. Meali bilinen veya bundan emin olunmayan maddeleri ayrı raporlayıp yerlerine eş güçlükte yedek kullanalım. Yalnızca Arapçasını ezbere bilenleri ayrıca işaretleyelim. Ön testte cevapları göstermeyelim.
+2. **Eşdeğer formlar.** Her grupta katılımcıların bir kısmı önce A, sonra B formunu, diğerleri ters sırayı alsın. Her formda iki tek tamlayanlı ve iki eşgüdümlü tamlayanlı örnek bulunsun. Hiçbir katılımcı aynı maddeyi iki kez görmesin. Test ayetlerini ders, ödev ve tekrar dışında tutalım. Hedef dışı adlara iki formda da aynı türden sözlük ipucu verelim.
+3. **Bir hafta sonra.** İlk hafta üç ders ve bunları izleyen 1. ve 3. gün tekrarları uygulanır. Son dersten yedi gün sonra öğrenci diğer formu çözer. Her maddede aynı iki önbilgi sorusunu yeniden yanıtlar. İlk yazılı cevabı öğretmen yardımı, meal veya anahtar olmadan alalım. Meali bilinmeyen dört madde tamamlanamazsa ölçümü eksik sayalım.
+4. **Puanlama.** Her maddede üç ayrı beceriye 0 veya 1 puan verelim. Kelime tanıma (K) için öğrenci “Rab” anlamındaki sözcüğü ipucusuz bulur. Yön ve sınır (Y) için baş ismi ve bütün tamlayanları gösterir. Ana anlam (A) için parçadaki ilişkiyi Türkçe eksiksiz kurar. Eş anlamlı cevapları kabul edelim. İki değerlendirici katılımcının kimliğini ve cevabın hangi testten geldiğini görmeden puanlasın. Ayrışan puanları anahtara dönerek birlikte karara bağlasınlar.
 
-**Yalnız değerlendiriciye örnek maddeler.** Bunlar farklı formlara konabilecek iki eşgüdüm örneğidir. Öğrenci ekranında kaynak metin içinde hedef parçayı bulur. Soru “Rab anlamındaki sözcüğü bul, hangi adlara bağlandığını işaretle, o parçanın anlamını yaz.” Tam ayeti çevirmek gerekmez.
+**Puanlayıcı eğitimi için açık örnekler.** Müzzemmil 73:9’daki رَّبُّ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ ve Şuarâ 26:24’teki رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ parçaları, bir baş isme iki adın bağlanmasını gösterir. Bunları puanlayıcılarla kapsam ve yön üzerinde konuşmak için kullanalım. Herkese açık bu iki örneği pilotun asıl ve yedek formlarından çıkaralım. [Tanzil 73:9][m] · [Tanzil 26:24][su]
 
-| Ayet parçası, harf ve hareke kontrolü | Sözlük ipucu | Anahtar (K / Y / A) |
-|---|---|---|
-| رَّبُّ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ · Kontrol edildi: [Tanzil, Müzzemmil 73:9][m] | doğu, batı | İlk sözcük / hem doğu hem batı ona bağlı / “doğunun ve batının Rabbi”. Yalnız doğuyu bağlamak Y ve A için 0. |
-| رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ · Kontrol edildi: [Tanzil, Şuarâ 26:24][su] | gökler, yer | İlk sözcük / gökler ile yer aynı ada bağlı / “göklerin ve yerin Rabbi”. Anahtar yalnız gösterilen parçayı kapsar. |
+Öğrenci, mealini bilmediği dört maddenin en az üçünde hem Y hem A puanı alırsa başarı eşiğine ulaşır. Ön testte zaten bu düzeyde olanları ayrı gösterelim. Raporda başlayan ve iki ölçümü tamamlayan kişi sayıları, bilinen ve yedekle değiştirilen maddeler, grup sonuçları, üç puanın ön ve son dağılımları ve bireysel değişim yer alsın. Beğenileri, izlenmeleri ve tanıdık ayetteki fark edişleri ayrı kaydedelim.
 
-Kişisel başarı, dört temiz maddenin en az üçünde **hem Y hem A** almak. Önceden aynı eşiği geçenleri tavan grubu olarak ayrıca bildir. Başlayanlar, ölçümü tamamlayanlar, tavan grubu, kirlenmiş ve yedek maddeler, alt grup sonuçları, ön/son K-Y-A dağılımları ve bireysel değişim raporda görünsün. Beğeni, izlenme ve tanıdık ayette yaşanan fark edişi ayrı sayfada tut.
-
-- **Devam:** 24 kişinin en az 18’i temiz eşleşmiş ölçümü tamamlar, başlangıçta eşik altında olan en az 12 kişi ölçülebilir ve bunların en az üçte ikisi son testte eşiği geçerse ders 4–12’ye geç.
-- **Pivot:** Yeterli ölçüm yoksa önce geri dönüşü veya madde havuzunu düzelt. Yeterli ölçümde geçiş üçte ikinin altındaysa baskın hata türüne göre örnekleri değiştir. Yeni katılımcılarla bir kez daha dene.
-- **Dur:** Düzeltilmiş ikinci pilot da devam ölçütlerini karşılamazsa yıllık seri yatırımını durdur. Uzman onayı alınamayan metinle pilotu başlatma. Küçük ve kontrolsüz denemeden nedensel üstünlük çıkarma. Olumlu sonuçtan sonra eşit süreli yalnız anlatım grubuyla karşılaştır.
+- **Devam edelim.** 24 kişiden en az 18’i iki ölçümü geçerli maddelerle tamamlamalı. Başlangıçta eşik altında olan en az 12 kişi ölçülebilmeli ve bunların en az üçte ikisi son testte eşiği geçmeli. Üç koşul da sağlanırsa ders 4–12’ye geçelim.
+- **Pilotu değiştirelim.** Geçerli ölçüm azsa geri dönüşü veya yedek madde havuzunu iyileştirelim. Geçerli ölçüm yeterli olduğu hâlde başarı düşükse en sık görülen hataya göre örnekleri değiştirip yeni katılımcılarla bir kez daha deneyelim.
+- **Yatırımı durduralım.** İkinci pilot da ölçütleri karşılamazsa yıllık seriye geçmeyelim. Her iki deneme için de metinlerin uzman onayı gerekir. Küçük, kontrol grubu olmayan pilot olumlu sonuç verirse yöntemin katkısını incelemek için eşit süreli, yalnızca anlatım alan bir grupla karşılaştıralım.
 
 ## 6. Ses kararı
 
@@ -138,7 +146,7 @@ Ses teknolojisine erişim Türkçe anlatım maliyeti için fırsat. Bu öğrenci
 
 **Bizim önerimiz / yorumumuz**
 
-Türkçede aynı paragrafın insan ve ElevenLabs sürümünü ses düzeyleri eşit, sırası değişen kör dinletide karşılaştır. Anlaşılırlık, sıcaklık, vurgu hatası ve düzeltme süresini kaydet. Belirgin sorun yoksa Türkçe taslaklarda sentez kullan. Tekil Arapça öğretim örneklerini öğretmen, yavaş ve ek sınırları anlaşılır biçimde okusun. Tilaveti bütünlük içinde yetkin insan okuyucudan al. İlk tercih kendi kaydımız ve yazılı yayın izni. Harici kayıt için okuyucu, eser, ticari video kapsamı ve atıf koşulu kayda geçsin. İzin belirsizse o kaydı kullanma.
+Aynı Türkçe paragrafı bir insan ve ElevenLabs seslendirsin. Dinleyiciler eşit ses düzeyindeki kayıtları, kaynaklarını bilmeden ve farklı sıralarda dinlesin. Anlaşılırlığı ve sıcaklığı soralım. Editör de vurgu hatalarını ve bunları düzeltmek için gereken süreyi kaydetsin. Sonuç uygunsa Türkçe taslaklarda sentezi kullanalım. Tekil Arapça örnekleri öğretmen, ek sınırları duyulacak bir hızda okusun. Tilaveti ise yetkin bir kâriden, pasajın bütünlüğünü koruyarak alalım. Harici kayıtta okuyucuyu, eseri, ticari video iznini ve atıf koşullarını belgeleyebildiğimizde kaydı kullanalım.
 
 ## 7. Üretim akışı
 
@@ -148,19 +156,40 @@ Tanzil aynen kopyalama, kaynak bağlantısı ve bildirim koşulları koyuyor. QA
 
 **Bizim önerimiz / yorumumuz**
 
-| Sıra | Araç ve sorumlu | Geçiş kontrolü |
+| Aşama | Araç ve sorumlu | Bir sonraki aşamaya geçiş ölçütü |
 |---|---|---|
-| Senaryo | Markdown, ders yazarı | Tek hedef, öğrenci yönergesi, kabul edilen cevaplar, sık yanlış ve tekrar günleri var mı? Başkasının dersini, görselini veya kelime listesini aktarma. |
-| Metin ve anlam | Sabit Tanzil Uthmani dosyası, Python, QAC, Diyanet; yazar ve Arapça uzmanı | Metni elle yazma. Sure:ayet ve kelime aralığından otomatik al. Her alıntının aynı sürümde o konumun birebir Unicode dizisi olduğunu doğrula. Besmele ve numaralandırmayı kontrol et. QAC ile ek/ilişkiyi, meal ve tefsirle bağlamı denetle. Türkçe açıklamayı kendin yaz. [Tanzil][tz] · [QAC][qac] · [Diyanet örneği][dib] |
-| Slayt | Sunum şablonu, tasarımcı | Kaynak alanını içe aktar. Sağdan sola sıra, hareke çakışması, telefonda okunurluk, renksizken de anlaşılır oklar ve cevabın ortaya çıkma anını denetle. |
-| Ses | İnsan kaydı veya onaylı Türkçe sentez, ses editörü | Terimleri dinle, Arapçayı ehil okuyucuya kontrol ettir, tilavet iznini ve kesme sınırlarını doğrula. |
-| Altyazı | Zaman kodlu VTT, Türkçe editörü ve Arapça uzmanı | Türkçe satırları sese göre düzelt. Arapça satırları aynı kaynaktan getirip referans karşılaştırmasını çalıştır. Son videoda yön ve zamanlamayı izle. |
-| Son kontrol | Telefonda ve masaüstünde dışa aktarılmış video, bağımsız okuyucu | İlk üç ders ve test anahtarının tamamına uzman onayı al. Yorum farkı varsa ilahiyat uzmanına danış, tartışmalı yorumu tek cevaplı ölçüme koyma. Hata açıkken yayın kapalı. |
-| Yayın | Kurucu, oynatma listesi ve sürüm kaydı | Onaydan sonra açıklamaya çalışma kâğıdı, sonraki ders, kaynaklar, lisans bildirimi ve düzeltme yolunu ekle. Önce pilot kararı. |
+| Senaryo | Ders yazarı Markdown kullanır. | Her dersin tek hedefi, açık yönergesi, kabul edilebilir cevapları, sık hataları ve tekrar günleri vardır. Yazar özgün örnek ve görseller hazırlar. |
+| Metin ve anlam | Yazar ve Arapça uzmanı sabit Tanzil Uthmani dosyası, Python, QAC ve Kur’an Yolu ile çalışır. | Betik parçayı sure, ayet ve kelime aralığına göre alır. Uzman ekleri ve ilişkileri QAC ile, özgün Türkçe açıklamanın bağlamını meal ve tefsirle denetler. [Tanzil][tz] · [QAC][qac] · [Diyanet][dib] |
+| Slayt | Tasarımcı kaynak metni şablona aktarır. | Sağdan sola sıra ve harekeler telefonda okunur. Bağları gösteren oklar renksiz de anlaşılır ve cevap öğrenciye süre tanındıktan sonra görünür. |
+| Ses | Ses editörü insan kaydını veya onaylı Türkçe sentezi dinler. | Terimler anlaşılırdır. Ehil okuyucu Arapça telaffuzu ve tilavetin kesildiği yerleri onaylar. Kayıt izni belgelenmiştir. |
+| Altyazı | Türkçe editörü ve Arapça uzmanı zaman kodlu VTT dosyasını inceler. | Türkçe satırlar sesle uyumludur. Arapça satırlar kaynak kontrolünden geçmiştir. Ekip son videoda yönü ve zamanlamayı izler. |
+| Son kontrol | Bağımsız uzman videoyu telefonda ve masaüstünde inceler. | İlk üç dersin ve test anahtarlarının tamamı onay alır. Yorum farkı ilahiyat uzmanıyla görüşülür. Tartışmalı örnek tek cevaplı testten çıkarılır, açık hatalar yayından önce düzeltilir. |
+| Yayın | Kurucu oynatma listesini ve sürüm kaydını yönetir. | Pilot sonunda yayın kararı verilirse açıklamaya çalışma kâğıdı, sonraki ders, kaynaklar, lisans bildirimi ve düzeltme için iletişim yolu eklenir. |
 
-Sonraki üretim görevi için önerilen düzen: `sources/` altında sürüm, sağlama toplamı ve lisanslar; `lessons/001/script.md`, `verses.json`, `slides/`, `audio/`, `captions/`, `worksheet.pdf`, `review.md` aynı ders klasöründe. `assessment/` altında kapalı formlar ve anahtarlar; `checks/` altında referans ve altyazı karşılaştırması. Öğrenci paketine test anahtarını dahil etme.
+**Metin kontrolünde iki ayrıntı.** Tanzil Uthmani metni bütünüyle Unicode NFC biçiminde değildir. Örneğin kaynakta şedde (U+0651) kesreden (U+0650) önce gelebilir. Kontrol betiği alıntı ile referansın geçici kopyalarını NFC’ye dönüştürerek karşılaştırsın. Slayta ve altyazıya ise doğrudan kaynaktan alınan özgün karakter dizisini aktarsın. Böylece karşılaştırma, lisansın aynen aktarma koşulunu bozmaz. [Uthmani dosyası][download] · [Tanzil lisansı][tz]
 
-## 8. Yol haritası
+Tanzil’in `txt-2` çıktısında Fâtiha ve Tevbe dışındaki surelerin ilk ayet satırı besmeleyle başlar. Betik kelimeleri saymadan önce yalnızca bu satırlardaki besmele önekini ayırsın. Kontrol örnekleri 114:1’de aralığın doğru parçayı verdiğini, 1:1’de besmelenin korunduğunu ve 9:1’de ilk kelimenin atlanmadığını sınasın. [Kaynak dosya][download] · [Nâs 114:1][nas]
+
+`sources/` sürümü, sağlama toplamını ve lisansları saklar. Her ders klasöründe senaryo (`lessons/001/script.md`), ayet aralıkları (`verses.json`), slaytlar, ses, altyazı, çalışma kâğıdı ve uzman incelemesi bulunur. `checks/` referans ve altyazı denetimlerini içerir. Pilot maddeleri, yedekleri ve cevap anahtarları yalnızca özel depoda tutulur. Herkese açık repoda `assessment/` altında veya başka bir yolda paylaşılmaz.
+
+## 8. Kurucuya açık kararlar
+
+**Kanıt ne diyor**
+
+Ders örnekleri ve ses kullanım koşulları tasarımı yönlendiriyor. Uzmanın ayırabileceği süre, gönüllülerin dönüşü ve haftalık yükün uygunluğu henüz doğrulanamadı. [Rakip incelemesi](arastirma/A-rakipler.md) · [Kayıt koşulları][terms]
+
+**Bizim önerimiz / yorumumuz**
+
+| Kurucunun kararı | Öneri |
+|---|---|
+| Kim denetleyecek, kaç saat ayırabilecek? | Kurucu, Kur’an Arapçası ve tefsir bağlamını değerlendirebilen bağımsız bir ilahiyatçı belirlesin. İlk senaryo ve örnek form için iki saatlik deneme öneriyoruz. Üç dersin toplam saati ve ücreti bu provadan sonra uzmanla kesinleşsin. |
+| Pilot gönüllülerine nasıl ulaşılacak? | Onaydan sonra bir yetişkin kursu öğretmeni, bir üniversite topluluğu ve bir hafızlık mezun grubu aracılığıyla davet iletelim. Her çevreden sekiz gönüllü hedefleyelim. |
+| Öğrenciye haftada iki saat önerelim mi? | İki saati deneme programı olarak açıklayalım. Katılımcıların gerçek çalışma sürelerini gördükten sonra haftalık vaadi kesinleştirelim. |
+| Tilaveti kim okuyacak? | Önceliği yazılı yayın izni veren yetkin bir kâriyle kendi kaydımıza verelim. Bu mümkün olmazsa kullanım kapsamı belgelenmiş harici kaydı seçelim. |
+| Kanal adı ve anlatıcı karakteri gerekli mi? | Pilotta açıklayıcı bir çalışma adı ve tutarlı bir anlatım sesi kullanalım. Kalıcı ad ve karakter tasarımını yayın kararına bırakalım. |
+| Gizli ölçüm malzemelerine kim erişecek? | Pilot sorularını ve anahtarlarını yalnızca kurucunun ve ölçüm ekibinin eriştiği ayrı bir özel depoda tutalım. Gönüllülere sadece kendilerine atanmış formu uygulama sırasında gösterelim. |
+
+## 9. Yol haritası
 
 **Kanıt ne diyor**
 
@@ -168,21 +197,21 @@ Açık ders örnekleri erişimi gösteriyor. Rakiplerde aynı koşullarda gecikm
 
 **Bizim önerimiz / yorumumuz**
 
-| Zaman | Çıktı | Karar |
+| Zaman | Ne hazır olacak? | Kurucu neye karar verecek? |
 |---|---|---|
-| 2 hafta | Kurucu ve uzman üç senaryo, ayrı test formları ve yedeklerini inceler. Bir slayt/ses örneğiyle telefon provası yapılır. | Metin, haklar, madde eşdeğerliği ve saat bütçesi uygunsa kapalı denemeye geç. |
-| 4 hafta | Üç ders tamamlanır, son dersten yedi gün sonra yazılı cevaplar toplanır. | Rubriği kör puanla, devam/pivot kuralını uygula. |
-| 8 hafta | Başarılıysa ilk 12 dersin kalan dokuzunu önceliklendir ve iki derslik haftalık kapasiteyi doğrula. Aksi durumda düzeltilmiş pilot ve gecikmeli ölçüm tamamlanır. | İkinci sonuçla üretimi sürdür veya durdur. Kamuya açma ve keşif deneyi ayrıca karara bağlanır. |
+| 2. hafta | Kurucu ve uzman üç senaryoyu, özel test formlarını ve yedeklerini inceler. Sesli bir slaytı telefonda denerler. | Metinler, haklar, formların güçlüğü ve saat bütçesi uygunsa kapalı pilot başlar. |
+| 4. hafta | Üç dersin ardından son dersten yedi gün sonraki yazılı çözümler toplanır. | Kurucu, bağımsız puanlama sonuçlarına göre ders 4–12’ye geçilmesine veya pilotun değişmesine karar verir. |
+| 8. hafta | İlk pilot başarılıysa kalan dokuz ders sıralanır ve haftada iki ders üretme kapasitesi kontrol edilir. Diğer durumda düzeltilmiş pilot ve gecikmeli ölçüm tamamlanır. | İkinci denemenin ardından Bölüm 5’teki kurala göre seri sürer veya durur. Kamuya açılma ve Shorts deneyi için ayrıca karar verilir. |
 
 ## Açık sorular / test edilmesi gerekenler
 
 **Kanıt ne diyor**
 
-Aralıklı çalışma için dayanak var, ancak öğrencinin evde anahtarı açmadan cevap yazacağı ve aynı takvimle döneceği doğrulanamadı. [Kim ve Webb][kim]
+Aralıklı çalışma için araştırma desteği var. Öğrencinin evde ilk cevabını anahtarı açmadan yazacağı ve belirlenen günlerde döneceği henüz doğrulanamadı. [Kim ve Webb][kim]
 
 **Bizim önerimiz / yorumumuz**
 
-Kaç katılımcı ilk cevabını saklıyor? Hafızlarda kaç yedek madde gerekiyor? Yön hatası Türkçe geri bildirimden sonra yeni örnekte azalıyor mu? Bir dersi doğrulamak kaç uzman saati alıyor? Bunları ilk pilotta kaydet. Shorts’tan derse geçenlerin ikinci oturuma dönüşünü ancak yayın kararı alınırsa ölç.
+Pilotta kaç kişinin ilk cevabını sakladığını, hafızlar için kaç yedek gerektiğini ve bir dersin kaç uzman saati aldığını kaydedelim. Özellikle şu soruyu izleyelim. Tamlamayı ters kuran öğrenci, Türkçe açıklamadan sonra yeni bir ayette yönü bulabiliyor mu? Yayın kararı çıkarsa Shorts üzerinden gelenlerin ikinci derse dönüşünü de ölçelim.
 
 ## Kaynakça
 
